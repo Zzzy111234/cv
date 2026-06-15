@@ -1,0 +1,90 @@
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{classic}
+\moderncvcolor{blue}
+\usepackage[dvipsnames,svgnames]{xcolor}
+
+\usepackage[normalem]{ulem}
+\useunder{\uline}{\ul}{}
+\usepackage[scale=0.78]{geometry}
+\usepackage{CJKutf8}
+\usepackage{fontawesome5}
+\usepackage{simpleicons}
+\usepackage{lmodern}
+\usepackage[scaled]{helvet}
+
+\name{Zheng}{Junwei}
+\title{\Large{Computer Science Undergraduate, Shanghai University}}
+
+\born{Oct 2004}
+\phone[mobile]{15715786709}
+\email{1246507997@qq.com}
+\social[github]{959-Z}
+\extrainfo{\faGlobe \href{https://959-Z.github.io/}{\;959-Z.github.io}}
+
+\photo[55pt][0.0pt]{./img/avatar.jpg}
+
+\begin{document}
+
+\makecvtitle
+
+\section{Education}
+\cventry{2023 -- 2027 (Expected)}{B.Eng. in Computer Science and Technology}{Shanghai University}{Shanghai}{China}{
+\begin{itemize}
+    \item GPA: 3.8/4.0 \quad Rank: top 10\%
+    \item Core coursework: Data Structures, Algorithms, Operating Systems, Computer Networks, Machine Learning, Deep Learning, Computer Vision, Natural Language Processing
+    \item Dean's List for academic excellence (2024, 2025)
+\end{itemize}
+}
+
+\section{Technical Skills}
+\cvitem{Programming Languages}{C/C++, Python, JavaScript, SQL, MATLAB}
+\cvitem{AI \& Machine Learning}{PyTorch, TensorFlow, Scikit-learn, Hugging Face Transformers, LangChain, OpenCV}
+\cvitem{Systems \& Tools}{Linux, Git, Docker, CMake, LaTeX, VS Code, Jupyter}
+\cvitem{Domains}{Computer Vision, Natural Language Processing, Reinforcement Learning, LLM Applications}
+
+\section{Research Experience}
+\cventry{2025 -- Present}{LLM-based Code Generation and Optimization}{AI Lab, Shanghai University}{}{}{
+\begin{itemize}
+    \item Fine-tuning large language models for automated C++ code generation and performance optimization
+    \item Building evaluation benchmarks for code generation quality using automated testing pipelines
+    \item Implemented a retrieval-augmented generation (RAG) system for code documentation search
+    \item Technologies: Python, PyTorch, LangChain, C++, Docker
+\end{itemize}
+}
+
+\cventry{2024 -- 2025}{Computer Vision for Autonomous Driving Perception}{Shanghai University}{}{}{
+\begin{itemize}
+    \item Developed multi-modal fusion algorithms combining LiDAR point clouds with camera images for 3D object detection
+    \item Implemented transformer-based BEV (Bird's Eye View) perception models in PyTorch
+    \item Achieved 15\% improvement in detection accuracy over baseline on nuScenes dataset
+    \item Published findings at the university's annual undergraduate research symposium
+\end{itemize}
+}
+
+\section{Projects}
+\cvitemwithcomment{MiniTorch}{A deep learning framework from scratch in C++/CUDA}{GitHub: \href{https://github.com/959-Z/minitorch}{\faGithub}}
+\begin{itemize}
+    \item Implemented automatic differentiation engine, tensor operations, and common neural network layers
+    \item Built CUDA kernels for GPU-accelerated matrix multiplication and convolution
+    \item Supports training of ResNet and Transformer models with performance comparable to PyTorch CPU backend
+\end{itemize}
+
+\cvitemwithcomment{SmartCampus Navigator}{Indoor positioning and navigation system}{GitHub: \href{https://github.com/959-Z/smart-campus}{\faGithub}}
+\begin{itemize}
+    \item Designed a Bluetooth-based indoor positioning system with sub-2m accuracy using trilateration algorithms
+    \item Built a full-stack application with React Native frontend and Python Flask backend
+    \item Applied Kalman filtering for real-time position smoothing
+\end{itemize}
+
+\cvitemwithcomment{Emotion-Aware Chatbot}{LLM-powered conversational agent with sentiment analysis}{GitHub: \href{https://github.com/959-Z/emotion-chat}{\faGithub}}
+\begin{itemize}
+    \item Fine-tuned LLaMA models with LoRA for context-aware emotional response generation
+    \item Integrated real-time sentiment analysis pipeline using RoBERTa for user input understanding
+    \item Deployed as a web application using FastAPI and WebSocket for low-latency interaction
+\end{itemize}
+
+\section{Extracurricular}
+\cvitem{2024 -- Present}{Vice President, Shanghai University AI Student Club --- Organizing workshops and hackathons on deep learning and LLM applications}
+\cvitem{2024}{Teaching Assistant for \textit{Data Structures and Algorithms} (C++ track) --- Held weekly office hours and graded programming assignments for 60+ students}
+
+\end{document}
